@@ -1,0 +1,7 @@
+node_modules
+.env
+.output
+.mastra
+mastra.db
+mastra.db-*
+dist
